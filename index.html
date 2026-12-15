@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WHOSE BAG｜新官網報告</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">WHOSE BAG</a>
+      <nav aria-label="報告導覽">
+        <a href="#catalog">逛逛商品</a><a href="#updates">活動與消息</a>
+        <a href="#checkout">結帳演示</a><a href="#faq">購物須知</a><a href="#contact">聯絡我們</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <p class="kicker">新官網專案報告</p>
+        <h1 id="title" lang="en">Everyday Bags,<br>Made for Your Life.</h1>
+        <p class="tagline">日常所需，剛剛好的包。</p>
+        <a class="button" href="#catalog">瀏覽代表包款</a>
+      </div>
+      <div class="brand-note">
+        <h2>關於我們</h2>
+        <p>WHOSE BAG 專注於日常包款與實用設計，在外型、收納與使用便利之間取得剛好的平衡，陪你走進每一天的生活。</p>
+      </div>
+    </section>
+
+    <section id="catalog" aria-labelledby="catalog-title">
+      <h2 id="catalog-title">逛逛商品</h2>
+      <div class="filters" id="filters" hidden>
+        <label>搜尋包款 <input id="query" type="search" placeholder="輸入品名、貨號或材質"></label>
+        <label>商品分類 <select id="category"><option value="">所有分類</option><option>側背包</option><option>手提包</option><option>後背包</option></select></label>
+        <p id="results" role="status"></p>
+      </div>
+      <div class="grid" id="products">
+        <article class="card" data-category="側背包">
+          <p class="kicker">側背包 · WB008</p><h3>LANA 輕量斜背小方包</h3>
+          <details><summary>商品特色</summary><p>聚酯纖維，輕量、多隔層、2WAY。</p></details>
+          <button type="button" data-add hidden>加入示範購物車</button>
+        </article>
+        <article class="card" data-category="手提包">
+          <p class="kicker">手提包 · WB012</p><h3>SADIE 尼龍兩用托特</h3>
+          <details><summary>商品特色</summary><p>防潑水尼龍，可收納 A4 文件和 15 吋筆電。</p></details>
+          <button type="button" data-add hidden>加入示範購物車</button>
+        </article>
+        <article class="card" data-category="後背包">
+          <p class="kicker">後背包 · WBKK030</p><h3>多口袋大容量後背包</h3>
+          <details><summary>商品特色</summary><p>防潑水聚酯纖維，可收納 A4 文件和 15 吋筆電。</p></details>
+          <button type="button" data-add hidden>加入示範購物車</button>
+        </article>
+      </div>
+      <p id="cart-status" role="status"></p>
+    </section>
+
+    <section id="updates" class="columns" aria-label="活動與消息">
+      <div>
+        <h2>精選活動</h2>
+        <ul class="entries">
+          <li><strong>任選 5 件 $999</strong><span>精選包款限時組合優惠</span></li>
+          <li><strong lang="en">DOUBLE BAG SET</strong><span>雙包限定組合</span></li>
+          <li><strong lang="en">LEATHER COLLECTION</strong><span>真皮系列限定優惠</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>最新消息</h2>
+        <ul class="entries">
+          <li><time datetime="2026-09-10">2026.09.10</time><strong>秋季新品正式上市</strong></li>
+          <li><time datetime="2026-09-01">2026.09.01</time><strong>九月會員限定優惠</strong></li>
+          <li><time datetime="2026-08-20">2026.08.20</time><strong>官網限定雙包活動</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="checkout" class="demo" aria-labelledby="checkout-title">
+      <h2 id="checkout-title">結帳演示</h2>
+      <p>報告用模擬流程。收件資料採固定範例，所有操作皆在本頁完成。</p>
+      <ol class="steps" id="steps">
+        <li>我的購物車</li><li>填寫資料</li><li>付款</li><li>完成訂購</li>
+      </ol>
+      <div id="checkout-controls" hidden>
+        <div id="step-content" tabindex="-1"></div>
+        <div class="actions">
+          <button id="back" type="button">上一步</button>
+          <button id="next" type="button">填寫資料</button>
+        </div>
+      </div>
+      <noscript><p>開啟 JavaScript 即可操作結帳演示。</p></noscript>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">購物須知</h2>
+      <div class="faq-list">
+        <details><summary>目前提供哪些付款方式？</summary>
+          <p>官網目前為購物流程預覽，尚未開放付款。正式開放後，實際可使用的付款方式請依結帳頁面顯示為準。</p>
+        </details>
+        <details><summary>運費如何計算？</summary>
+          <p>目前購物車設定為折扣後商品金額滿 NT$1,500 免運；未達門檻時，運費於結帳時計算。</p>
+          <p>運費與免運優惠依網站當期設定為準。實際運費與免運條件，請以購物車及正式開放後的結帳頁面顯示金額為準。</p>
+        </details>
+        <details><summary>配送方式有哪些？</summary>
+          <p>官網目前尚未開放物流選擇。正式提供的配送方式，請以結帳頁面顯示的選項為準。</p>
+          <h3>超商取貨提醒</h3>
+          <p>若訂單提供便利商店取貨，商品送達指定門市後，請依物流通知完成取件。便利商店取貨具有材積限制；若商品數量或體積超出限制，請聯絡客服確認宅配等其他可用方式。若訂單成立後才發現超過材積限制，WHOSE BAG 客服將主動聯絡協助處理。</p>
+        </details>
+        <details><summary>如何修改訂購內容、地址或取消訂單？</summary>
+          <p>官網目前尚未開放線上下單與會員訂單管理。若有既有訂單需要協助，請透過「聯絡我們」頁面的客服資訊與 WHOSE BAG 聯絡。</p>
+          <h3>修改訂購內容</h3>
+          <p>請先聯絡客服確認訂單狀態。若無法直接修改商品內容，需確認原訂單取消後再重新下單；訂單已進入包裝或出貨程序時，可能無法再修改。</p>
+          <h3>修改配送資訊與取消訂單</h3>
+          <p>尚未進入包裝或出貨作業的訂單，可聯絡客服確認是否能修改配送資訊或取消。訂單取消完成後即無法復原；重新下單時，價格、活動與庫存皆以當下資訊為準。</p>
+        </details>
+        <details><summary>訂購後多久可以收到商品？</summary>
+          <p>一般現貨商品預計於訂單確認後 1～3 個工作天內安排出貨；此為安排出貨時間，實際送達時間依物流配送狀況而定。</p>
+          <h3>預購商品</h3>
+          <p>依各商品頁標示的預計出貨時間為準。</p>
+          <p>若遇缺貨、斷色、大型活動、連續假期、天災或物流配送量較大，出貨時間可能調整。如有特殊情況，WHOSE BAG 將依實際訂單狀況通知顧客。完成訂購後，請留意訂單狀態及配送通知。</p>
+        </details>
+        <details><summary>超商取貨沒有在期限內領取怎麼辦？</summary>
+          <p>若您的訂單使用超商取貨，超過便利商店規定期限仍未取件，商品將由物流退回 WHOSE BAG。原訂單無法直接重新配送；若仍需要商品，請聯絡客服確認重新下單方式。</p>
+          <h3>重要提醒</h3>
+          <p>為避免影響其他消費者權益及物流資源，若多次發生超商逾期未領、貨到付款拒收或惡意棄單，WHOSE BAG 保留限制部分付款方式、配送方式或訂購權限的權利。</p>
+        </details>
+        <details><summary>如何使用 ATM 轉帳？</summary>
+          <p>官網目前尚未開放 ATM 轉帳，請勿依本頁資訊自行匯款。</p>
+          <p>未來若結帳頁面提供 ATM 轉帳，請依該筆訂單顯示的轉帳帳號、應付款金額與付款期限完成付款。款項確認後，才會進入後續訂單處理流程；實際步驟依結帳及付款服務頁面的說明為準。</p>
+        </details>
+        <details><summary>如何辦理退換貨？</summary>
+          <p>如需申請退換貨，請先聯絡 WHOSE BAG 客服，提供訂單資訊並確認處理方式。退回商品請維持完整狀態，並確認以下項目：</p>
+          <ul>
+            <li>商品未經實際使用</li>
+            <li>商品吊牌完整</li>
+            <li>商品配件完整</li>
+            <li>商品原始包裝完整</li>
+            <li>贈品完整</li>
+            <li>防塵袋等隨附物品完整</li>
+          </ul>
+          <p>請避免直接摺疊、擠壓，或以可能造成商品損傷的方式寄回。若商品有使用痕跡、污損、人為損壞、配件缺失或其他影響完整性的情況，後續處理方式依 WHOSE BAG 退換貨規範及相關法令辦理。</p>
+          <h3>退貨前請再次確認</h3>
+          <p>若原訂單符合滿額贈品、買一送一或其他贈品活動，退貨後若訂單不再符合原活動條件，相關贈品亦須依活動規則一併退回。</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">聯絡我們</h2>
+      <dl class="columns service">
+        <div><dt>LINE 客服</dt><dd>@whosebag</dd></div>
+        <div><dt>客服電話</dt><dd>0939-313-040</dd></div>
+        <div><dt>服務時間</dt><dd>週一至週五 09:00–20:00</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer><div class="wrap header-inner"><span>WHOSE BAG · 新官網報告展示</span><a href="#top">回到頁首</a></div></footer>
+</body>
+</html>
